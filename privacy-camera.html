@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Noctura 36 | illumina Software</title>
+  <link rel="icon" type="image/png" href="icon_camera.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #07090d;
+      --card-bg: rgba(15, 20, 28, 0.94);
+      --card-border: rgba(230, 170, 72, 0.28);
+      --amber-primary: #f6c467;
+      --amber-accent: #e6aa48;
+      --amber-glow: rgba(230, 170, 72, 0.16);
+      --teal-light: #38bdf8;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-dark);
+      background-image: 
+        radial-gradient(circle at 15% 15%, rgba(230, 170, 72, 0.10) 0%, transparent 40%),
+        radial-gradient(circle at 85% 85%, rgba(56, 189, 248, 0.07) 0%, transparent 40%);
+      color: var(--text-main);
+      line-height: 1.75;
+      padding: 40px 20px 80px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 48px 40px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7), 0 0 35px var(--amber-glow);
+    }
+
+    .header-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--amber-primary);
+      text-decoration: none;
+      transition: all 0.2s ease;
+      padding: 8px 16px;
+      background: rgba(230, 170, 72, 0.10);
+      border: 1px solid rgba(230, 170, 72, 0.28);
+      border-radius: 999px;
+    }
+
+    .back-btn:hover {
+      color: #ffffff;
+      background: rgba(230, 170, 72, 0.22);
+      border-color: var(--amber-primary);
+      transform: translateX(-3px);
+    }
+
+    .studio-tag {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--amber-accent);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      color: var(--amber-primary);
+      margin-bottom: 10px;
+      letter-spacing: -0.5px;
+      line-height: 1.25;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 28px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .meta-bar span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .section-lead {
+      color: #cbd5e1;
+      font-size: 1.02rem;
+      margin-bottom: 24px;
+      line-height: 1.7;
+    }
+
+    .apps-section-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--amber-accent);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .app-card {
+      background: rgba(230, 170, 72, 0.07);
+      border: 1px solid rgba(230, 170, 72, 0.32);
+      border-radius: 18px;
+      padding: 20px 22px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      transition: all 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .app-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: var(--amber-accent);
+      opacity: 0.75;
+      transition: opacity 0.2s ease;
+    }
+
+    .app-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--amber-primary);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45), 0 0 20px rgba(230, 170, 72, 0.15);
+      background: rgba(230, 170, 72, 0.12);
+    }
+
+    .app-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      border: 2px solid rgba(230, 170, 72, 0.55);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.5);
+      object-fit: cover;
+      flex-shrink: 0;
+      background-color: #0b0f17;
+    }
+
+    .app-details {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .app-details h3 {
+      font-size: 1.18rem;
+      color: #ffffff;
+      font-weight: 700;
+      margin: 0 0 4px 0;
+      line-height: 1.25;
+    }
+
+    .app-details .pkg-name {
+      font-size: 0.8rem;
+      color: var(--amber-primary);
+      font-family: monospace;
+      margin-bottom: 6px;
+      word-break: break-all;
+    }
+
+    .app-details .app-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--amber-primary);
+      background: rgba(230, 170, 72, 0.14);
+      border: 1px solid rgba(230, 170, 72, 0.28);
+      border-radius: 6px;
+      padding: 2px 8px;
+    }
+
+    h2 {
+      color: var(--amber-primary);
+      margin-top: 42px;
+      margin-bottom: 16px;
+      font-size: 1.35rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      letter-spacing: -0.2px;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 1.2em;
+      background: var(--amber-accent);
+      border-radius: 2px;
+    }
+
+    h3 {
+      color: #e2e8f0;
+      font-size: 1.08rem;
+      font-weight: 600;
+      margin-top: 22px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      font-size: 0.98rem;
+    }
+
+    ul, ol {
+      padding-left: 24px;
+      margin-bottom: 20px;
+    }
+
+    li {
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      font-size: 0.96rem;
+    }
+
+    li strong {
+      color: #e2e8f0;
+    }
+
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: monospace;
+      font-size: 0.88rem;
+      color: var(--amber-primary);
+    }
+
+    a {
+      color: var(--amber-primary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 0.2s;
+    }
+
+    a:hover {
+      color: #ffffff;
+    }
+
+    .highlight-card {
+      background: rgba(230, 170, 72, 0.08);
+      border: 1px solid rgba(230, 170, 72, 0.28);
+      border-radius: 14px;
+      padding: 18px 22px;
+      margin: 22px 0;
+    }
+
+    .highlight-card p {
+      margin-bottom: 0;
+      color: #f1f5f9;
+    }
+
+    .footer-divider {
+      margin-top: 50px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--text-dim);
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 32px 20px;
+      }
+      h1 {
+        font-size: 1.85rem;
+      }
+      .apps-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header-nav">
+      <a href="index.html" class="back-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Back to Studio Home
+      </a>
+      <span class="studio-tag">illumina Software</span>
+    </div>
+
+    <h1>Privacy Policy — Noctura 36</h1>
+    
+    <div class="meta-bar">
+      <span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polyline points="12 6 12 12 16 14"></polyline>
+        </svg>
+        Effective Date: November 12, 2026
+      </span>
+      <span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+          <circle cx="12" cy="13" r="4"></circle>
+        </svg>
+        Dedicated Photography Application Policy
+      </span>
+    </div>
+
+    <p class="section-lead">
+      Welcome to <strong>illumina Software</strong> ("we", "our", or "us"). This Privacy Policy applies specifically to <strong>Noctura 36</strong>, our analog film photography and camera application for Android. We built Noctura 36 with a strict <strong>100% offline, on-device privacy architecture</strong> so your photographs, film rolls, and personal moments remain exclusively yours.
+    </p>
+
+    <div class="apps-section-title">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+        <circle cx="12" cy="13" r="4"></circle>
+      </svg>
+      Covered Application
+    </div>
+
+    <div class="apps-grid">
+      <div class="app-card">
+        <img src="icon_camera.png" alt="Noctura 36 App Icon" class="app-icon">
+        <div class="app-details">
+          <h3>Noctura 36</h3>
+          <div class="pkg-name">com.illumina.filmcamera</div>
+          <span class="app-tag">Film Camera &amp; Darkroom Pipeline</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="highlight-card">
+      <p>
+        <strong>Zero Data Collection &amp; 100% Offline Guarantee:</strong> Noctura 36 does <strong>not</strong> request internet access, does <strong>not</strong> use remote servers, does <strong>not</strong> include advertising or analytics SDKs, and <strong>never</strong> uploads, transmits, or shares your photos, videos, camera feed, or personal information outside your device.
+      </p>
+    </div>
+
+    <h2>1. Permissions We Request &amp; How They Are Used</h2>
+    <p>
+      Noctura 36 requests only the minimum hardware permission required to function as a camera application:
+    </p>
+    <ul>
+      <li>
+        <strong>Camera Permission (<code>android.permission.CAMERA</code>):</strong><br>
+        Used solely to access your device's camera sensors via Android Camera2 APIs to render the real-time film viewfinder preview, control lens/flash/exposure settings, and capture still photographs (JPEG or RAW sensor buffers) when you press the shutter button. The camera feed is processed strictly in local device memory and is never streamed, recorded in the background, or transmitted anywhere.
+      </li>
+      <li>
+        <strong>No Internet, Location, or Microphone Permissions:</strong><br>
+        Noctura 36 does not declare <code>android.permission.INTERNET</code>, <code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, or <code>RECORD_AUDIO</code>. Even slideshow video exports (MP4/H.264) are generated offline without an audio track.
+      </li>
+    </ul>
+
+    <h2>2. On-Device Image Processing &amp; Local Storage</h2>
+    <h3>A. Local Film Roll Storage</h3>
+    <p>
+      When you take a photo in Noctura 36, the image pipeline (RAW demosaicing, film color profile emulation, grain synthesis, optional light leaks, and amber date stamp rendering) executes entirely on your device's processor and GPU:
+    </p>
+    <ul>
+      <li><strong>Private Application Storage:</strong> Captured 36-frame film rolls, roll index metadata (<code>rolls/index.json</code>), and your selected camera settings (film stock, camera body character, aspect ratio, date stamp toggle, and RAW/JPEG preferences) are stored locally within the application's private internal storage directory.</li>
+      <li><strong>Cloud Backup Disabled:</strong> To protect your private photographs from unintended cloud synchronization, Android system auto-backup is explicitly disabled (<code>android:allowBackup="false"</code>) in the application manifest.</li>
+    </ul>
+
+    <h3>B. Exporting &amp; Sharing Media (MediaStore &amp; FileProvider)</h3>
+    <ul>
+      <li><strong>Saving to Device Gallery:</strong> When you choose to export individual photos, full film rolls, or 1080&times;1920 MP4 slideshow clips, Noctura 36 writes the exported files directly to your device's local gallery under <code>Pictures/Noctura 36</code> (for JPEG photos) and <code>Movies/Noctura 36</code> (for MP4 video slideshows) using the standard Android <code>MediaStore</code> API.</li>
+      <li><strong>User-Initiated Sharing:</strong> When you tap the Share button, Noctura 36 uses Android's secure <code>androidx.core.content.FileProvider</code> to grant temporary, one-time read access to the target app you explicitly select on your phone.</li>
+    </ul>
+
+    <h3>C. Photographic EXIF Metadata</h3>
+    <p>
+      Saved JPEG files include standard photographic EXIF metadata generated on-device (such as capture timestamp, shutter speed, ISO sensitivity, lens aperture, focal length, digital zoom ratio, and the selected Noctura 36 film profile and camera body). Noctura 36 does not request GPS permissions or fetch your geographic location; if the underlying camera hardware source frame contains standard photographic tags, they remain strictly inside the local JPEG file on your device.
+    </p>
+
+    <h2>3. Third-Party Services, Analytics &amp; Advertising</h2>
+    <p>
+      Noctura 36 contains <strong>no third-party analytics SDKs, no crash-reporting cloud agents, and no advertising networks</strong>. It uses only standard, open-source Android Jetpack libraries (AndroidX Compose, Core-KTX, and ExifInterface) and locally bundled font assets (such as the DSEG7 Classic font for on-device date stamps), all of which operate completely offline.
+    </p>
+
+    <h2>4. Data Retention &amp; How to Delete Your Data</h2>
+    <p>
+      Because all photographs, film rolls, and settings reside solely on your device, you have complete and immediate control over your data at all times:
+    </p>
+    <ul>
+      <li><strong>In-App Deletion:</strong> You can delete any individual photo directly inside the Noctura 36 in-app roll gallery, which permanently removes the file and updates the local roll index.</li>
+      <li><strong>Clearing App Data or Uninstalling:</strong> Clearing storage via <em>Android Settings &gt; Apps &gt; Noctura 36 &gt; Storage &gt; Clear Storage / Clear Cache</em> or uninstalling the application permanently erases all film rolls and preferences stored inside the app's private directory.</li>
+      <li><strong>Exported Gallery Files:</strong> Photos and slideshow videos that you have explicitly exported to your phone's system gallery (<code>Pictures/Noctura 36</code> or <code>Movies/Noctura 36</code>) remain in your device gallery until you delete them using your preferred gallery or file manager app.</li>
+    </ul>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Noctura 36 is a general-audience photography tool and does not knowingly collect, solicit, or transmit any personal information from anyone, including children under the age of 13. All functionality operates offline on the user's local device, in full compliance with the Children's Online Privacy Protection Act (COPPA) and Google Play Families policies.
+    </p>
+
+    <h2>6. International Privacy Rights (GDPR, CCPA &amp; Global Standards)</h2>
+    <p>
+      Under data protection laws such as the European Union General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA/CPRA), users have the right to know what personal data is collected, accessed, or sold. Because Noctura 36 does not collect, transmit, store on external servers, or sell any personal data or telemetry, no personal data is held by illumina Software.
+    </p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>
+      If we introduce new features in future updates to Noctura 36 that affect how data is handled, we will update this Privacy Policy and revise the "Effective Date" at the top of this page. We encourage you to review this page periodically.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have any questions, concerns, or feedback regarding this Privacy Policy or <strong>Noctura 36</strong>, please contact us:
+    </p>
+    <ul style="list-style-type: none; padding-left: 0;">
+      <li style="margin-bottom: 8px;"><strong>Developer / Studio:</strong> illumina Software</li>
+      <li style="margin-bottom: 8px;"><strong>Application:</strong> Noctura 36 (<code>com.illumina.filmcamera</code>)</li>
+      <li style="margin-bottom: 8px;"><strong>Official Website:</strong> <a href="https://illuminadevsoft.github.io/" target="_blank" rel="noopener">https://illuminadevsoft.github.io/</a></li>
+      <li style="margin-bottom: 8px;"><strong>Support Email:</strong> <a href="mailto:illumina.dev.soft@gmail.com">illumina.dev.soft@gmail.com</a></li>
+    </ul>
+
+    <div class="footer-divider">
+      <span>&copy; 2026 illumina Software. All rights reserved.</span>
+      <span>Noctura 36 &bull; Analog Film Camera for Android</span>
+    </div>
+  </div>
+</body>
+</html>
