@@ -349,7 +349,7 @@
           <circle cx="12" cy="12" r="10"></circle>
           <polyline points="12 6 12 12 16 14"></polyline>
         </svg>
-        Effective Date: October 1, 2026
+        Effective Date: December 7, 2026
       </span>
       <span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -373,7 +373,7 @@
       Covered Games &amp; Applications
     </div>
 
-    <!-- 3 Games Grid with Verified Icons -->
+    <!-- 4 Games Grid with Verified Icons -->
     <div class="apps-grid">
       <!-- Game 1: Hong Kong Mahjong Game -->
       <div class="app-card">
@@ -398,6 +398,14 @@
           <h3>Mahjong 3D</h3>
         </div>
       </div>
+
+      <!-- Game 4: Capsa 3D -->
+      <div class="app-card">
+        <img src="icon_capsa_3d.png" alt="Capsa 3D Icon" class="app-icon">
+        <div class="app-details">
+          <h3>Capsa 3D</h3>
+        </div>
+      </div>
     </div>
 
     <div class="highlight-card">
@@ -418,8 +426,8 @@
 
     <h3>B. Game State and Local Preferences</h3>
     <ul>
-      <li><strong>Local Device Storage (PlayerPrefs / SharedPreferences):</strong> Audio volume (music &amp; sound effects), table cloth themes, tile face styles, game mode preferences, and offline high scores are stored locally on your device hardware.</li>
-      <li><strong>Transient Multiplayer State (Hong Kong Mahjong Game &amp; Mahjong 3D):</strong> When playing online multiplayer matches, temporary in-game action packets (such as selected avatar index, temporary nickname, and tile discard/meld actions) are transmitted securely over WebSocket to coordinate realtime board synchronization among table participants. These session packets are ephemeral and discarded once the match concludes.</li>
+      <li><strong>Local Device Storage (PlayerPrefs / SharedPreferences):</strong> Audio volume (music &amp; sound effects), haptic feedback settings, language preferences, table cloth themes, tile and card face styles, game mode preferences, and offline high scores are stored locally on your device hardware.</li>
+      <li><strong>Transient Multiplayer State (Hong Kong Mahjong Game, Mahjong 3D &amp; Capsa 3D):</strong> When playing online multiplayer matches, temporary in-game action packets (such as selected avatar index, temporary guest display name, and tile/card play, discard, pass, or meld actions) are transmitted securely over WebSocket to coordinate realtime board synchronization among table participants. These session packets are ephemeral and discarded once the match concludes.</li>
       <li><strong>Offline Zen Progress (ASMR Mahjong):</strong> Board layout configurations, undo/hint states, and puzzle completion stats reside completely on your local device.</li>
     </ul>
 
@@ -478,7 +486,7 @@
     </p>
     <ul>
       <li>
-        <strong>Local Data Removal:</strong> Because game history, theme selections, and preferences are saved locally on your mobile device, you can permanently erase all local game data at any time by navigating to <em>Android Settings &gt; Apps &gt; [Game Name] (Hong Kong Mahjong Game / ASMR Mahjong / Mahjong 3D) &gt; Storage &gt; Clear Data / Clear Cache</em>, or by uninstalling the application.
+        <strong>Local Data Removal:</strong> Because game history, theme selections, and preferences are saved locally on your mobile device, you can permanently erase all local game data at any time by navigating to <em>Android Settings &gt; Apps &gt; [Game Name] (Hong Kong Mahjong Game / ASMR Mahjong / Mahjong 3D / Capsa 3D) &gt; Storage &gt; Clear Data / Clear Cache</em>, or by uninstalling the application.
       </li>
       <li>
         <strong>Multiplayer Transient Data:</strong> Multiplayer room states and discard events are held in volatile server memory only for the duration of the match and are discarded after the room closes.
@@ -490,7 +498,7 @@
 
     <h2>6. Children's Privacy (COPPA &amp; Families Compliance)</h2>
     <p>
-      We place utmost importance on protecting the privacy of young players. Our games (<strong>Hong Kong Mahjong Game</strong>, <strong>ASMR Mahjong</strong>, and <strong>Mahjong 3D</strong>) are not directed to children under the age of 13. We do not knowingly collect, request, or solicit personal information from children under 13 years of age. If we learn that we have unintentionally collected personal information from a child under 13 without verifiable parental consent, we will promptly delete that information from our records.
+      We place utmost importance on protecting the privacy of young players. Our games (<strong>Hong Kong Mahjong Game</strong>, <strong>ASMR Mahjong</strong>, <strong>Mahjong 3D</strong>, and <strong>Capsa 3D</strong>) are not directed to children under the age of 13. We do not knowingly collect, request, or solicit personal information from children under 13 years of age. If we learn that we have unintentionally collected personal information from a child under 13 without verifiable parental consent, we will promptly delete that information from our records.
     </p>
 
     <h2>7. Security Measures</h2>
@@ -522,7 +530,7 @@
 
     <div class="footer-divider">
       <span>&copy; 2026 illumina Software. All rights reserved.</span>
-      <span>Hong Kong Mahjong Game &bull; ASMR Mahjong &bull; Mahjong 3D</span>
+      <span>Hong Kong Mahjong Game &bull; ASMR Mahjong &bull; Mahjong 3D &bull; Capsa 3D</span>
     </div>
   </div>
 </body>
