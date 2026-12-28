@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Support · Noctura 36 for iOS</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f8f6ef;--ink:#1d1c18;--line:#c9c6bb;--fire:#d8491c;--mono:"SFMono-Regular",Menlo,Consolas,monospace}
+body{margin:0;color:var(--ink);background:var(--paper);font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main,header,footer{width:min(86%,1160px);margin:auto}
+header,footer,nav,.brand,.date{display:flex;align-items:center}
+header,footer{justify-content:space-between}
+header{height:92px;border-bottom:1px solid var(--line)}
+.brand{font-size:25px;font-weight:700;letter-spacing:-1.35px;gap:9px}
+.brand svg{width:31px;height:31px}
+.brand b{font:600 12px var(--mono);letter-spacing:-.06em;align-self:flex-start;margin:3px 0 0 -6px}
+a{color:inherit;text-underline-offset:4px}
+nav{font:12px var(--mono);gap:4px}
+nav a{text-decoration:none;display:grid;place-items:center;width:44px;height:44px;position:relative;isolation:isolate}
+nav a:before{content:"";position:absolute;inset:5px 0;border-radius:30px;z-index:-1}
+nav a:hover:before{background:#e9e6db}
+html:lang(en) [lang=id],html:lang(id) [lang=en]{display:none}
+nav a[aria-current]{color:white}
+nav a[aria-current]:before{background:var(--ink)}
+.hero{position:relative;display:flex;flex-direction:column;justify-content:center;height:clamp(420px,38vw,510px);isolation:isolate}
+.eyebrow,.date,footer,section>span{font:12px/1.4 var(--mono);letter-spacing:.035em}
+.eyebrow{display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:9px;height:9px;background:var(--fire);border-radius:100%}
+h1{font:normal clamp(102px,10.7vw,152px)/.84 "Times New Roman",Times,serif;letter-spacing:-.055em;margin:30px 0 35px -.036em}
+h1:lang(id){font-size:clamp(86px,9.6vw,138px)}
+em{display:block;font-weight:400;letter-spacing:-.057em}
+em:after{content:".";color:var(--fire)}
+.date{color:#645f54;gap:12px;font-size:11px;letter-spacing:0}
+.date:before{content:"";width:26px;height:1px;background:currentColor}
+.art{position:absolute;right:-8.14%;width:61%;height:100%;z-index:-1;pointer-events:none;overflow:hidden}
+.art svg{height:100%;width:100%;display:block}
+article{border-top:1.5px solid var(--ink)}
+section{display:grid;grid-template-columns:8% 36% 1fr;padding:43px 0 46px;border-bottom:1px solid var(--line)}
+section>span{padding-top:6px;color:#a73812}
+h2{font-size:clamp(23px,2.05vw,30px);font-weight:550;line-height:1.14;letter-spacing:-.032em;margin:0;padding-right:17%;text-wrap:balance}
+p{font-size:clamp(16px,1.35vw,18px);line-height:1.65;letter-spacing:-.012em;color:#47463f;margin:0;max-width:60ch;overflow-wrap:anywhere}
+strong{color:var(--ink);font-weight:600}
+p a:hover,footer a:hover{color:#a73812}
+footer{padding:32px 0 50px;font-size:11px;color:#55524a}
+footer a{text-decoration:none;padding:12px 0}
+@media(min-width:1349px){.art{width:calc(50vw + 34px);max-width:800px;right:min(18px,max(-186px,580px - 50vw))}}
+@media(max-width:850px){section{grid-template-columns:7% 37% 1fr}h2{padding-right:10%}.date{font-size:10px}.hero{height:375px}h1{font-size:88px}h1:lang(id){font-size:75px}.art{width:58%}}
+@media(max-width:640px){
+ header{height:72px}.brand{font-size:21px}.brand svg{width:26px;height:26px}.brand b{font-size:10px}
+ .hero{height:auto;padding:32px 0 24px}.eyebrow{font-size:10px;gap:7px}.eyebrow:before{width:7px;height:7px}
+ h1,h1:lang(id){font-size:clamp(63px,15.6vw,94px);margin:20px 0 23px -.04em}
+ h1:lang(id){font-size:13vw}
+ .art{right:-8.14%;width:56%;height:78%;top:11%}
+ .art svg{width:124%;margin-left:-9%}
+ .date{gap:8px}.date:before{width:14px}
+ section{padding:28px 0 31px;grid-template-columns:34px 1fr;row-gap:14px}
+ section>span{font-size:11px;padding-top:4px}h2{font-size:22px;padding:0}
+ p{grid-column:2;font-size:16px;line-height:1.58}
+ footer{font-size:10px;padding:18px 0 30px}
+}
+@media print{nav,.art,footer a{display:none}.hero{height:auto;padding:20px 0}h1,h1:lang(id){font-size:48px;margin:14px 0}em{display:inline}section{break-inside:avoid;padding:16px 0}p{font-size:11pt}h2{font-size:15pt}}
+footer{flex-wrap:wrap;gap:6px 16px}
+footer .other{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:480px){footer>span{width:100%}}
+@media(max-width:640px){h1{font-size:14vw}}
+p .mail{display:inline-block;font-weight:550;letter-spacing:-.015em;color:#a73812;margin:0 0 .65em}
+</style>
+</head>
+<body id="top">
+<header>
+  <div class="brand"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+  <defs><path id="blade" stroke="#f8f6ef" stroke-width="1.2" d="M3 10A14.4 14.4 0 0 1 15.4 1.6L20.2 10Z"/></defs>
+  <use href="#blade" transform="rotate(0 16 16)"/><use href="#blade" transform="rotate(60 16 16)"/><use href="#blade" transform="rotate(120 16 16)"/><use href="#blade" transform="rotate(180 16 16)"/><use href="#blade" transform="rotate(240 16 16)"/><use href="#blade" transform="rotate(300 16 16)"/></svg>Noctura<b>36</b></div>
+  <nav aria-label="Language / Bahasa"><a href="#en" aria-label="English" aria-current="true">EN</a><a href="#id" aria-label="Bahasa Indonesia">ID</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <div class="eyebrow">Noctura 36 for iOS</div>
+    <h1 lang="en">App <em>Support</em></h1>
+    <h1 lang="id">Pusat <em>Bantuan</em></h1>
+    <div class="date" lang="en">illumina Software</div>
+    <div class="date" lang="id">illumina Software</div>
+    <div class="art" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 500" preserveAspectRatio="xMinYMid meet">
+<defs>
+ <linearGradient id="metal"><stop stop-color="#0a0908"/><stop offset=".08" stop-color="#302e2a"/><stop offset=".24" stop-color="#5b5953"/><stop offset=".31" stop-color="#393732"/><stop offset=".58" stop-color="#201f1c"/><stop offset=".87" stop-color="#070706"/><stop offset="1" stop-color="#272420"/></linearGradient>
+ <linearGradient id="label"><stop stop-color="#87300b"/><stop offset=".07" stop-color="#ef5414"/><stop offset=".25" stop-color="#ff883b"/><stop offset=".36" stop-color="#ff7528"/><stop offset=".64" stop-color="#ff570b"/><stop offset=".88" stop-color="#d43c05"/><stop offset="1" stop-color="#702107"/></linearGradient>
+ <linearGradient id="celluloid"><stop stop-color="#0c0a09"/><stop offset=".27" stop-color="#38261d"/><stop offset=".53" stop-color="#301e18"/><stop offset=".7" stop-color="#782813"/><stop offset=".86" stop-color="#e45719"/><stop offset="1" stop-color="#471d14"/></linearGradient>
+ <linearGradient id="flare" x2=".8" y2="1"><stop stop-color="#151311"/><stop offset=".55" stop-color="#211b18"/><stop offset=".75" stop-color="#602214"/><stop offset="1" stop-color="#ff7120"/></linearGradient>
+ <pattern id="perfs" width="37" height="20" patternUnits="userSpaceOnUse"><rect x="3" y="2" width="22" height="15" rx="3" fill="black"/></pattern>
+ <mask id="negative"><rect x="260" y="100" width="420" height="300" fill="white"/><path fill="url(#perfs)" d="M260 120H680V140H260ZM260 360H680V380H260Z"/></mask>
+ <filter id="shadow" x="-40%" y="-40%" width="190%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+ <pattern id="ribs" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0V5" stroke="#000" stroke-width="2"/></pattern>
+</defs>
+<g transform="rotate(12 266 252)" font-family="Helvetica Neue,Arial,sans-serif">
+ <rect x="148" y="123" width="255" height="325" rx="36" filter="url(#shadow)" opacity=".29" fill="#492206"/>
+ <g mask="url(#negative)">
+  <rect x="260" y="106" width="420" height="288" fill="url(#celluloid)"/>
+  <rect x="386" y="155" width="268" height="189" rx="3" fill="url(#flare)"/>
+  <path d="M391 155H653M390 344H653" stroke="#ff9353" opacity=".22"/>
+  <rect x="260" y="106" width="420" height="288" filter="url(#grain)" opacity=".17" style="mix-blend-mode:screen"/>
+  <g fill="#ffc77a" font-size="10" font-family="monospace" letter-spacing="2">
+   <text x="423" y="117">NOCTURA 36</text><text x="453" y="152">35</text><text x="608" y="152">36 ▶</text>
+   <text x="537" y="391">36A</text><text x="400" y="391">▌▌▍█▎▌▍▏▌</text>
+  </g>
+ </g>
+ <rect x="317" y="100" width="69" height="300" rx="5" fill="#110f0c"/>
+ <path d="M378 104V397" stroke="#625956" stroke-width="3"/>
+ <rect x="194" y="44" width="97" height="50" rx="6" fill="url(#metal)"/>
+ <rect x="195" y="49" width="95" height="31" fill="url(#ribs)" opacity=".68"/>
+ <rect x="205" y="409" width="85" height="22" rx="5" fill="url(#metal)"/>
+ <rect x="134" y="78" width="224" height="342" rx="15" fill="url(#metal)"/>
+ <path d="M134 111H358V386H134Z" fill="url(#label)"/>
+ <g fill="#20170f">
+  <text x="157" y="175" font-size="46" font-weight="bold" letter-spacing="-3.1">Noctura</text>
+  <path d="M155 192H339V194H155Z"/>
+  <text x="156" y="215" font-family="monospace" font-size="12" letter-spacing="2">COLOR NEGATIVE</text>
+  <text x="151" y="308" font-size="110" font-weight="bold" letter-spacing="-9">36</text>
+  <text x="277" y="304" font-size="15" font-weight="bold">EXP.</text>
+  <path d="M134 324H358V333H134ZM134 337H358V342H134ZM134 346H358V349H134Z"/>
+  <text x="157" y="373" font-size="13" font-weight="bold" letter-spacing=".7">ISO 100</text>
+  <text x="285" y="373" font-size="13" font-weight="bold">35 mm</text>
+ </g>
+ <rect x="134" y="111" width="224" height="275" filter="url(#grain)" opacity=".23" style="mix-blend-mode:overlay"/>
+ <g fill="url(#metal)" stroke="#171510" stroke-width="2">
+  <rect x="129" y="79" width="234" height="19" rx="7"/>
+  <rect x="129" y="400" width="234" height="19" rx="7"/>
+ </g>
+ <path d="M136 82H355M136 403H355" stroke="#fff" stroke-opacity=".31" stroke-width="2"/>
+ <path d="M136 95H355M136 416H355" stroke="#060403" stroke-width="3"/>
+</g>
+</svg>
+</div>
+  </div>
+  <article lang="en">
+    <section>
+      <span aria-hidden="true">01</span>
+      <h2>Contact illumina Software</h2>
+      <p><a class="mail" href="mailto:illumina.dev.soft@gmail.com?subject=Noctura%2036%20for%20iOS">illumina.dev.soft@gmail.com</a><br>For help with Noctura 36, email us your iPhone model, iOS version and what happened. If you saw an error, include the exact message. No photo is needed.</p>
+    </section>
+    <section>
+      <span aria-hidden="true">02</span>
+      <h2>How do I enable the camera?</h2>
+      <p>Tap <strong>Continue</strong> in Noctura, then allow camera access. If you previously declined, tap <strong>Open Settings</strong> and turn on Camera. If access is restricted, check Screen Time or ask your device administrator.</p>
+    </section>
+    <section>
+      <span aria-hidden="true">03</span>
+      <h2>Where are my photos?</h2>
+      <p>Tap the thumbnail beside the shutter to open your Rolls. Open a photo and tap <strong>Save to Gallery</strong> to copy it to Photos. If saving is blocked, check Noctura’s Photos permission in iOS Settings.</p>
+    </section>
+    <section>
+      <span aria-hidden="true">04</span>
+      <h2>How do I edit a photo?</h2>
+      <p>In Photos, select one image and tap <strong>Share → Noctura 36</strong>. Look under More if needed. You can also tap the six dots in Noctura and choose <strong>Edit Photo</strong>. Tap <strong>Save Copy</strong> to keep the original intact.</p>
+    </section>
+    <section>
+      <span aria-hidden="true">05</span>
+      <h2>My Roll is full. What now?</h2>
+      <p>Each Roll holds 36 photos. Open Rolls and tap <strong>Load New Roll</strong>. Your previous photos stay in their original Roll. Finish or discard any unfinished Half Frame before switching.</p>
+    </section>
+    <section>
+      <span aria-hidden="true">06</span>
+      <h2>Why is Instant Memories unavailable?</h2>
+      <p>Fill the active Roll with 36 photos or choose a previous Roll with 20–36 photos. Then tap <strong>Instant Memories</strong> to create a video.</p>
+    </section>
+    <section>
+      <span aria-hidden="true">07</span>
+      <h2>Before removing Noctura</h2>
+      <p><strong>Save your photos to Photos first.</strong> Deleting the app removes its local Rolls. Check that the copies you want to keep are visible in Photos before you delete the app.</p>
+    </section>
+  </article>
+  <article lang="id">
+    <section>
+      <span aria-hidden="true">01</span>
+      <h2>Hubungi illumina Software</h2>
+      <p><a class="mail" href="mailto:illumina.dev.soft@gmail.com?subject=Noctura%2036%20for%20iOS">illumina.dev.soft@gmail.com</a><br>Untuk bantuan seputar Noctura 36, kirim email berisi model iPhone, versi iOS, dan kendala yang Anda alami. Jika muncul pesan kesalahan, sertakan teksnya. Anda tidak perlu mengirim foto.</p>
+    </section>
+    <section>
+      <span aria-hidden="true">02</span>
+      <h2>Bagaimana cara mengaktifkan kamera?</h2>
+      <p>Ketuk <strong>Lanjutkan</strong> di Noctura, lalu izinkan akses kamera. Jika sebelumnya Anda menolak izin, ketuk <strong>Buka Pengaturan</strong> dan aktifkan Kamera. Jika akses dibatasi, periksa Durasi Layar atau hubungi administrator perangkat.</p>
+    </section>
+    <section>
+      <span aria-hidden="true">03</span>
+      <h2>Di mana foto saya?</h2>
+      <p>Ketuk gambar kecil di sebelah tombol rana untuk membuka Roll. Buka foto dan ketuk <strong>Simpan ke Galeri</strong> untuk menyalinnya ke app Foto. Jika gagal, periksa izin akses Foto untuk Noctura di Pengaturan iOS.</p>
+    </section>
+    <section>
+      <span aria-hidden="true">04</span>
+      <h2>Bagaimana cara mengedit foto?</h2>
+      <p>Di app Foto, pilih satu gambar dan ketuk <strong>Bagikan → Noctura 36</strong>. Jika belum terlihat, cari di Lainnya. Anda juga bisa mengetuk tombol enam titik di Noctura dan memilih <strong>Edit Foto</strong>. Ketuk <strong>Simpan Salinan</strong> agar foto asli tetap utuh.</p>
+    </section>
+    <section>
+      <span aria-hidden="true">05</span>
+      <h2>Roll saya penuh. Lalu bagaimana?</h2>
+      <p>Setiap Roll memuat 36 foto. Buka Roll dan ketuk <strong>Mulai Roll Baru</strong>. Foto sebelumnya tetap ada di Roll asal. Selesaikan atau buang Half Frame yang belum selesai sebelum berganti Roll.</p>
+    </section>
+    <section>
+      <span aria-hidden="true">06</span>
+      <h2>Mengapa Instant Memories belum bisa dipakai?</h2>
+      <p>Penuhi Roll aktif hingga 36 foto atau pilih Roll lama yang berisi 20–36 foto. Lalu ketuk <strong>Instant Memories</strong> untuk membuat video.</p>
+    </section>
+    <section>
+      <span aria-hidden="true">07</span>
+      <h2>Sebelum menghapus Noctura</h2>
+      <p><strong>Simpan foto ke galeri terlebih dahulu.</strong> Menghapus aplikasi juga menghapus Roll yang tersimpan di dalamnya. Pastikan semua foto yang ingin Anda simpan sudah muncul di app Foto.</p>
+    </section>
+  </article>
+</main>
+<footer><span>© 2026 illumina Software</span><a class="other" lang="en" href="privacy-noctura-ios.html#en">Privacy Policy</a><a class="other" lang="id" href="privacy-noctura-ios.html#id">Kebijakan Privasi</a><a href="#top" onclick="window.scrollTo(0,0);return false"><span lang="en">Back to top</span><span lang="id">Ke atas</span> ↑</a></footer>
+<script>
+function language(){
+  const lang=location.hash==='#id'?'id':'en';
+  document.documentElement.lang=lang;
+  document.title=(lang==='id'?'Bantuan':'Support')+' · Noctura 36 for iOS';
+  document.querySelectorAll('nav a').forEach(a=>{
+    if(a.hash==='#'+lang) a.setAttribute('aria-current','true');
+    else a.removeAttribute('aria-current');
+  });
+}
+window.addEventListener('hashchange',language);
+language();
+</script>
+</body>
+</html>

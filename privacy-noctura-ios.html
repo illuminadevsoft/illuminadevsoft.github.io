@@ -61,6 +61,9 @@ footer a{text-decoration:none;padding:12px 0}
  footer{font-size:10px;padding:18px 0 30px}
 }
 @media print{nav,.art,footer a{display:none}.hero{height:auto;padding:20px 0}h1,h1:lang(id){font-size:48px;margin:14px 0}em{display:inline}section{break-inside:avoid;padding:16px 0}p{font-size:11pt}h2{font-size:15pt}}
+footer{flex-wrap:wrap;gap:6px 16px}
+footer .other{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:480px){footer>span{width:100%}}
 </style>
 </head>
 <body id="top">
@@ -133,7 +136,7 @@ footer a{text-decoration:none;padding:12px 0}
     <section>
       <span aria-hidden="true">01</span>
       <h2>Your photos stay under your control</h2>
-      <p><strong>Noctura 36 for iOS collects no personal data.</strong> We do not track you or use ads, analytics or <strong>generative AI</strong>. Photo editing and face detection run on your device. We do not receive your photos or facial data.</p>
+      <p><strong>Noctura 36 for iOS collects no personal data.</strong> We do not track you or use ads, analytics or <strong>generative AI</strong>. Photo editing and face detection run on your device. We do not receive your photos or facial data.<br><br>Noctura temporarily detects faces for focus and uses facial landmarks for Soft Portrait effects. These features do not identify you. Noctura never saves or transmits face detection data or landmarks.</p>
     </section>
     <section>
       <span aria-hidden="true">02</span>
@@ -160,7 +163,7 @@ footer a{text-decoration:none;padding:12px 0}
     <section>
       <span aria-hidden="true">01</span>
       <h2>Foto Anda dalam kendali Anda</h2>
-      <p><strong>Noctura 36 untuk iOS tidak mengumpulkan data pribadi.</strong> Kami tidak melacak Anda atau menggunakan iklan, analitik, maupun <strong>AI generatif</strong>. Penyuntingan foto dan deteksi wajah berjalan di perangkat Anda. Kami tidak menerima foto atau data wajah Anda.</p>
+      <p><strong>Noctura 36 untuk iOS tidak mengumpulkan data pribadi.</strong> Kami tidak melacak Anda atau menggunakan iklan, analitik, maupun <strong>AI generatif</strong>. Penyuntingan foto dan deteksi wajah berjalan di perangkat Anda. Kami tidak menerima foto atau data wajah Anda.<br><br>Noctura mendeteksi wajah untuk membantu fokus dan menggunakan titik acuan wajah untuk efek Soft Portrait. Data ini hanya diproses sesaat di perangkat Anda. Noctura tidak menggunakannya untuk mengenali identitas Anda dan tidak menyimpan atau mengirimkannya.</p>
     </section>
     <section>
       <span aria-hidden="true">02</span>
@@ -184,7 +187,7 @@ footer a{text-decoration:none;padding:12px 0}
     </section>
   </article>
 </main>
-<footer><span>© 2026 illumina Software</span><a href="#top" onclick="window.scrollTo(0,0);return false"><span lang="en">Back to top</span><span lang="id">Ke atas</span> ↑</a></footer>
+<footer><span>© 2026 illumina Software</span><a class="other" lang="en" href="support-noctura-ios.html#en">Support</a><a class="other" lang="id" href="support-noctura-ios.html#id">Bantuan</a><a href="#top" onclick="window.scrollTo(0,0);return false"><span lang="en">Back to top</span><span lang="id">Ke atas</span> ↑</a></footer>
 <script>
 function language(){
   const lang=location.hash==='#id'?'id':'en';
